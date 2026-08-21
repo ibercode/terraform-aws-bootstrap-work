@@ -1,0 +1,8 @@
+# Replace these values after the state bucket has been created.
+
+bucket              = "work-terraform-state-123456789012-eu-west-1"
+key                 = "bootstrap/terraform.tfstate"
+region              = "eu-west-1"
+encrypt             = true
+use_lockfile        = true
+allowed_account_ids = ["123456789012"]
